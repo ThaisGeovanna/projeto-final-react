@@ -1,4 +1,4 @@
-# Projeto Final - Pokédex (entrega parcial)
+# Projeto Final - Pokédex 
 App em React com React Router, Tailwind CSS, Context API e PokeAPI.
 
 ## Como rodar
