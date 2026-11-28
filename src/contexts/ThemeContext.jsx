@@ -1,9 +1,9 @@
-import { createContext, useState, useEffect } from "react";
-
-export const ThemeContext = createContext(null);
+import { useState, useEffect } from "react";
+import { ThemeContext } from "./themeCtx";
 
 // Lê o tema salvo no localStorage; se não tiver, usa a preferência do sistema
 function temaInicial() {
+
   try {
     const salvo = localStorage.getItem("tema");
     if (salvo === "dark" || salvo === "light") return salvo;
